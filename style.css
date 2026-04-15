@@ -1,0 +1,11 @@
+body {
+  text-align: center;
+  padding-top: 50px;
+  font-family: Arial;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 5px;
+  cursor: pointer;
+}
